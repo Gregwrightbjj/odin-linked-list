@@ -22,6 +22,8 @@ node --version
 node main.js
 ```
 
+**What these commands do.** Git downloads the repository and its history into `odin-linked-list`. The folder changes put the following project commands inside the clone. The version command prints what this terminal is actually running. Node prints the pet chain and checks that lookups and link changes give the expected results.
+
 ```text
 ( dog ) -> ( cat ) -> ( parrot ) -> ( hamster ) -> ( snake ) -> ( turtle ) -> null
 All linked list checks passed.
