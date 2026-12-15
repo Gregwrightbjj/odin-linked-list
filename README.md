@@ -80,3 +80,7 @@ flowchart TD
 ```
 
 **How to read it.** Follow the branch that matches your terminal. **Expected** is the answer the test asked for. **Actual** is the answer your code gave it. The line number in `main.js` points to the check that disagreed. If Node stops at the `import` line, check the Node version in the same WSL terminal. [Full walkthrough and troubleshooting](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-linked-lists.md#5-run-the-project)
+
+## What you just did
+
+You built a list out of cards that tell you which card comes next. Reading `at(1)` follows one link from dog to cat. Inserting and removing cards changes those links, which is why the rest of the chain can stay connected while a card moves in or out.
